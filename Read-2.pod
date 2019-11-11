@@ -1,0 +1,37 @@
+### ###################################################################
+###  JQuery:
+
+### Allows you to perform JavaScript tasks such as selecting elements, handling events, and other functions such as updating the DOM tree, animating elements into and out of view, and more!
+### Is a JavaScript file you include in your web pages
+### Uses CSS style selectors to find elements
+### It is a function with one parameter (the CSS style selector) ex. $('nav.top')
+### It uses methods to complete tasks. ex. $('nav.top').addClass('new-class')
+### It can complete common tasks with less code
+### Automatically cross-browser compatible
+### You can set CSS properties with JQuery and change CSS rules
+### ###################################################################
+
+### Usage Details about JQuery:
+
+### When selecting one or more elements JQuery returns an object
+### JQuery also creates event objects for all event handling functions
+### When retrieving info if there is more than one instance of the CSS selector type it will only return info from the first instance of that element
+### When updating info if more than one element of the same CSS selector exists it will update all of those elements
+### JQuery objects store references to the corresponding nodes of the DOM tree
+### With JQuery you can update multiple elements at once without needing to use a loop
+### You can 'chain' several methods onto a JQuery call to run multiple functions in one line of code
+### JQuery.ready() checks that the page is ready for your code to work with
+### $(this) can be used to access the current element in JQuery
+### ###################################################################
+### JQuery Methods:
+
+### .html() - retrieves the html inside the first element in the matched set (and any of it's children) .text() - retrieves the content from every element in the selection (and the content of descendants) *Both of the above can also be used to update the content of elements with JQuery) .replaceWith() - replaces every element in the matched set with the new content. It also returns the replaced elements .remove() - removes all elements in the matched set .before() - inserts content before the selected elements .after() - inserts content after the selected elements .prepend() - inserts content inside the selected elements after the opening tag .append() - inserts content inside the selected elements before the closing tag .attr() - retrieves or sets an attribute and it's value .removeAttr() - removes an attribute and it's value .addClass() - adds a new value of the class attribute .removeClass() - removes a value from the class attribute .each() - allows you to perform one or more statements on every item in the selection .on() - handles all events, can take the event, function, selector and data parameters.
+### ###############################################################
+### Six Reasons for Pair programming :
+### 1. Greater efficiency
+### 2. Engaged collaboration
+### 3. Learning from fellow students
+### 4. Social skills
+### 5. Job interview readiness
+### 6. Work environment readiness
+### ###################################################################
